@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>ACR Tech — Digital Strategy & Market Research | Unpaste</title>
+    <meta name="description" content="Strategic advisory document for ACR Tech's digital presence — covering market research, website audit, content strategy, SEO opportunities, and LinkedIn playbook.">
+    <!-- OG Tags -->
+    <meta property="og:title" content="ACR Tech — Digital Strategy & Market Research">
+    <meta property="og:description" content="Research-backed strategy to support Salt Agency's website rebuild for ACR Tech. Competitive landscape, content strategy, SEO opportunities, and LinkedIn playbook.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Unpaste">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ACR Tech — Digital Strategy & Market Research">
+    <meta name="twitter:description" content="Research-backed strategy to support Salt Agency's website rebuild for ACR Tech.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* ============================================
+           ACR TECH STRATEGY DOCUMENT
+           Swiss Brutalist: Red + Off-white + Monospace
+           Advisory document — no pricing, no CTAs
+           ============================================ */
+
+        :root {
+            --red: #DC2626;
+            --red-hover: #B91C1C;
+            --red-glow: rgba(220, 38, 38, 0.12);
+            --fg: #09090B;
+            --bg: #FAFAFA;
+            --muted: #71717A;
+            --muted-border: #E4E4E7;
+            --card: #FFFFFF;
+            --secondary: #F4F4F5;
+            --dark: #18181B;
+            --dark-card: #27272A;
+            --dark-muted: #A1A1AA;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .mono { font-family: 'DM Mono', monospace; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+        .section-pad { padding: 80px 0; }
+
+        .label {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--red);
+            margin-bottom: 12px;
+            display: inline-block;
+            background: var(--red-glow);
+            padding: 4px 10px;
+            border-left: 2px solid var(--red);
+        }
+
+        .label-light {
+            color: #FCA5A5;
+            background: rgba(220, 38, 38, 0.2);
+            border-left-color: #FCA5A5;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.01em;
+        }
+
+        h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+
+        /* ---- SCROLL PROGRESS ---- */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: var(--red);
+            z-index: 200;
+            transition: width 0.1s linear;
+        }
+
+        /* ---- HEADER ---- */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(250, 250, 250, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--muted-border);
+        }
+
+        .header-top {
+            padding: 12px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .unpaste-logo {
+            font-family: 'DM Mono', monospace;
+            font-weight: 500;
+            font-size: 15px;
+            color: var(--fg);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .unpaste-logo .mark {
+            width: 20px;
+            height: 20px;
+            background: var(--red);
+            display: inline-block;
+        }
+
+        .header-meta {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .section-nav {
+            display: flex;
+            gap: 0;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            border-top: 1px solid var(--muted-border);
+            padding: 0;
+        }
+
+        .section-nav::-webkit-scrollbar { display: none; }
+
+        .section-nav a {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            color: var(--muted);
+            text-decoration: none;
+            padding: 8px 12px;
+            white-space: nowrap;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .section-nav a:hover,
+        .section-nav a.active {
+            color: var(--fg);
+            border-bottom-color: var(--red);
+        }
+
+        /* ---- HERO ---- */
+        .hero {
+            padding: 72px 24px 64px;
+            border-bottom: 2px solid var(--red);
+        }
+
+        .hero .container { max-width: 960px; }
+
+        .hero h1 {
+            font-size: clamp(28px, 5vw, 44px);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 .highlight { color: var(--red); }
+
+        .hero .subtitle {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 640px;
+            margin-bottom: 32px;
+            line-height: 1.65;
+        }
+
+        .hero-meta {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta-item {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+        }
+
+        .hero-meta-item span {
+            display: block;
+            color: var(--muted);
+            margin-bottom: 2px;
+        }
+
+        /* ---- CARDS ---- */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card-grid-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .card {
+            border: 1px solid var(--muted-border);
+            padding: 24px;
+            background: var(--card);
+        }
+
+        .card h3 {
+            font-family: 'DM Mono', monospace;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.55;
+        }
+
+        .card-accent {
+            border-left: 3px solid var(--red);
+        }
+
+        .card-critical {
+            border-color: var(--red);
+            background: rgba(220, 38, 38, 0.03);
+        }
+
+        /* ---- DARK SECTIONS ---- */
+        .dark-section {
+            background: var(--dark);
+            color: var(--bg);
+        }
+
+        .dark-section h2 { color: var(--bg); }
+        .dark-section h3 { color: var(--bg); }
+        .dark-section p { color: var(--dark-muted); }
+        .dark-section .label { color: #FCA5A5; background: rgba(220, 38, 38, 0.2); border-left-color: #FCA5A5; }
+
+        .dark-card {
+            background: var(--dark-card);
+            border: 1px solid #3F3F46;
+            padding: 24px;
+        }
+
+        .dark-card h3 { font-family: 'DM Mono', monospace; font-size: 14px; font-weight: 500; }
+        .dark-card p { font-size: 14px; line-height: 1.55; }
+
+        /* ---- STAT HIGHLIGHTS ---- */
+        .stat-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin: 32px 0;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 24px 16px;
+        }
+
+        .stat-item .stat-number {
+            font-size: 42px;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .stat-item .stat-number.red { color: var(--red); }
+        .stat-item .stat-number.light-red { color: #FCA5A5; }
+
+        .stat-item .stat-desc {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        .dark-section .stat-item .stat-desc { color: var(--dark-muted); }
+
+        /* ---- TABLES ---- */
+        .styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin: 20px 0;
+        }
+
+        .styled-table thead th {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+            text-align: left;
+            padding: 10px 14px;
+            border-bottom: 2px solid var(--muted-border);
+        }
+
+        .styled-table tbody td {
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--muted-border);
+            vertical-align: top;
+        }
+
+        .styled-table tbody tr:last-child td { border-bottom: none; }
+        .styled-table tbody tr:hover { background: var(--secondary); }
+
+        .dark-section .styled-table thead th { color: var(--dark-muted); border-bottom-color: #3F3F46; }
+        .dark-section .styled-table tbody td { border-bottom-color: #3F3F46; color: var(--dark-muted); }
+        .dark-section .styled-table tbody tr:hover { background: var(--dark-card); }
+
+        .badge {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            padding: 2px 8px;
+            display: inline-block;
+        }
+
+        .badge-zero { background: rgba(220, 38, 38, 0.1); color: var(--red); }
+        .badge-low { background: rgba(34, 197, 94, 0.1); color: #16A34A; }
+        .badge-med { background: rgba(234, 179, 8, 0.1); color: #CA8A04; }
+        .badge-high { background: rgba(220, 38, 38, 0.1); color: var(--red); }
+
+        /* ---- CHECKLIST ---- */
+        .checklist {
+            list-style: none;
+            margin: 16px 0;
+        }
+
+        .checklist li {
+            font-size: 14px;
+            padding: 10px 0;
+            border-bottom: 1px dashed var(--muted-border);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            line-height: 1.5;
+        }
+
+        .checklist li::before {
+            content: '!';
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: white;
+            background: var(--red);
+            min-width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+        }
+
+        .checklist-ok li::before {
+            content: '+';
+            background: #16A34A;
+        }
+
+        /* ---- SWOT-STYLE GRID ---- */
+        .swot-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .swot-card {
+            padding: 24px;
+            border: 1px solid var(--muted-border);
+            background: var(--card);
+        }
+
+        .swot-card h3 {
+            font-family: 'DM Mono', monospace;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--muted-border);
+        }
+
+        .swot-card.strength h3 { color: #16A34A; border-bottom-color: #16A34A; }
+        .swot-card.weakness h3 { color: var(--red); border-bottom-color: var(--red); }
+        .swot-card.opportunity h3 { color: #2563EB; border-bottom-color: #2563EB; }
+
+        .swot-card ul {
+            list-style: none;
+        }
+
+        .swot-card ul li {
+            font-size: 14px;
+            color: var(--muted);
+            padding: 6px 0;
+            border-bottom: 1px dashed var(--muted-border);
+            line-height: 1.5;
+        }
+
+        .swot-card ul li:last-child { border-bottom: none; }
+
+        /* ---- COLOUR SWATCHES ---- */
+        .swatch-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin: 16px 0;
+        }
+
+        .swatch {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .swatch .color-box {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--muted-border);
+        }
+
+        /* ---- PILLAR CARDS ---- */
+        .pillar-card {
+            border: 1px solid var(--muted-border);
+            background: var(--card);
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+
+        .pillar-card .pillar-num {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--red);
+            background: var(--red-glow);
+            padding: 3px 8px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .pillar-card h3 { font-size: 17px; margin-bottom: 6px; }
+
+        .pillar-card .pillar-desc {
+            font-size: 14px;
+            color: var(--muted);
+            margin-bottom: 16px;
+            line-height: 1.55;
+        }
+
+        .pillar-card .content-ideas {
+            list-style: none;
+        }
+
+        .pillar-card .content-ideas li {
+            font-size: 13px;
+            color: var(--fg);
+            padding: 5px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+
+        .pillar-card .content-ideas li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 6px;
+            height: 6px;
+            background: var(--red);
+        }
+
+        /* ---- CALENDAR TABLE ---- */
+        .calendar-month {
+            margin-bottom: 32px;
+        }
+
+        .calendar-month h3 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--fg);
+        }
+
+        /* ---- LINKEDIN SECTION ---- */
+        .li-format-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .li-format-card {
+            padding: 20px;
+            border: 1px solid var(--muted-border);
+            background: var(--card);
+            position: relative;
+        }
+
+        .li-format-card .rank {
+            font-family: 'DM Mono', monospace;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--red);
+            opacity: 0.2;
+            position: absolute;
+            top: 12px;
+            right: 16px;
+        }
+
+        .li-format-card h4 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+        .li-format-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+        .mistakes-list {
+            list-style: none;
+            counter-reset: mistakes;
+        }
+
+        .mistakes-list li {
+            counter-increment: mistakes;
+            font-size: 14px;
+            padding: 10px 0;
+            padding-left: 32px;
+            position: relative;
+            border-bottom: 1px dashed var(--muted-border);
+            line-height: 1.5;
+        }
+
+        .mistakes-list li::before {
+            content: counter(mistakes);
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--red);
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* ---- RECOMMENDATIONS ---- */
+        .rec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .rec-card {
+            background: var(--dark-card);
+            border: 1px solid #3F3F46;
+            padding: 28px;
+        }
+
+        .rec-card .rec-category {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #FCA5A5;
+            margin-bottom: 12px;
+        }
+
+        .rec-card h3 { font-size: 15px; color: var(--bg); margin-bottom: 12px; }
+
+        .rec-card ol {
+            list-style: none;
+            counter-reset: rec;
+        }
+
+        .rec-card ol li {
+            counter-increment: rec;
+            font-size: 13px;
+            color: var(--dark-muted);
+            padding: 5px 0;
+            padding-left: 24px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .rec-card ol li::before {
+            content: counter(rec) '.';
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            font-weight: 500;
+            color: #FCA5A5;
+            position: absolute;
+            left: 0;
+        }
+
+        /* ---- COMPETITOR CARDS ---- */
+        .competitor-card {
+            border: 1px solid var(--muted-border);
+            background: var(--card);
+            padding: 24px;
+        }
+
+        .competitor-card .threat-level {
+            font-family: 'DM Mono', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            padding: 2px 8px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .threat-medium { background: rgba(234, 179, 8, 0.1); color: #CA8A04; }
+        .threat-low { background: rgba(34, 197, 94, 0.1); color: #16A34A; }
+        .threat-indirect { background: var(--secondary); color: var(--muted); }
+
+        .competitor-card h3 { font-size: 16px; margin-bottom: 4px; }
+        .competitor-card .comp-meta { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+        .competitor-card p { font-size: 14px; color: var(--muted); line-height: 1.55; }
+
+        /* ---- LOGO WALL ---- */
+        .logo-wall {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            align-items: center;
+            margin: 24px 0;
+        }
+
+        .logo-wall .logo-item {
+            font-family: 'DM Mono', monospace;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--fg);
+            padding: 12px 20px;
+            border: 1px solid var(--muted-border);
+            background: var(--card);
+        }
+
+        /* ---- FADE IN ANIMATION ---- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ---- SECTION ALTERNATION ---- */
+        .alt-section { background: var(--secondary); border-top: 1px solid var(--muted-border); border-bottom: 1px solid var(--muted-border); }
+
+        /* ---- FOOTER ---- */
+        footer {
+            padding: 40px 24px;
+            border-top: 1px solid var(--muted-border);
+        }
+
+        footer .footer-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        footer p {
+            font-family: 'DM Mono', monospace;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        footer a { color: var(--muted); text-decoration: none; }
+        footer a:hover { color: var(--fg); }
+
+        /* ---- RESPONSIVE ---- */
+        @media (max-width: 768px) {
+            .section-pad { padding: 56px 0; }
+            .card-grid-3 { grid-template-columns: 1fr; }
+            .swot-grid { grid-template-columns: 1fr; }
+            .stat-row { grid-template-columns: 1fr 1fr; }
+            .hero-meta { gap: 16px; }
+            .header-meta { display: none; }
+            footer .footer-inner { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 480px) {
+            .stat-row { grid-template-columns: 1fr; }
+            .li-format-grid { grid-template-columns: 1fr; }
+            .card-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============================== HEADER ============================== -->
+<header>
+    <div class="container">
+        <div class="header-top">
+            <a href="https://unpaste.ai" class="unpaste-logo" target="_blank"><span class="mark"></span>unpaste</a>
+            <span class="header-meta">Prepared for Salt Agency</span>
+        </div>
+        <nav class="section-nav" id="sectionNav">
+            <a href="#profile">Profile</a>
+            <a href="#audit">Website Audit</a>
+            <a href="#competitors">Competitors</a>
+            <a href="#position">Market Position</a>
+            <a href="#architecture">Site Architecture</a>
+            <a href="#strategy">Content Strategy</a>
+            <a href="#calendar">90-Day Calendar</a>
+            <a href="#linkedin">LinkedIn Playbook</a>
+            <a href="#recommendations">Recommendations</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+    <div class="container">
+        <span class="label">Strategic Advisory</span>
+        <h1>ACR Tech<br><span class="highlight">Digital Strategy &amp; Market Research</span></h1>
+        <p class="subtitle">Research-backed strategy to support Salt Agency's website rebuild for ACR Tech. Covers competitive landscape, website audit, content strategy, SEO opportunities, and a LinkedIn playbook — everything needed to build a site that generates leads, not just looks good.</p>
+        <div class="hero-meta">
+            <div class="hero-meta-item">
+                <span>Client</span>
+                <strong>ACR Tech (via Salt Agency)</strong>
+            </div>
+            <div class="hero-meta-item">
+                <span>Date</span>
+                <strong>February 2026</strong>
+            </div>
+            <div class="hero-meta-item">
+                <span>Prepared by</span>
+                <strong>Unpaste</strong>
+            </div>
+            <div class="hero-meta-item">
+                <span>Document</span>
+                <strong>Confidential</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== BUSINESS PROFILE ============================== -->
+<section class="section-pad" id="profile">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">01 — Business Profile</span>
+            <h2>Who ACR Tech Is</h2>
+            <p style="font-size:16px; color:var(--muted); max-width:700px; margin-bottom:32px; line-height:1.65;">Australian Coating Removal Technology (ACR Tech) is the <strong style="color:var(--fg);">exclusive Australasian licensee</strong> of RPR Technologies AS (Norway) — a patented electromagnetic heat induction system that removes industrial coatings from steel surfaces without blasting, chemicals, or water waste.</p>
+        </div>
+
+        <div class="stat-row reveal">
+            <div class="stat-item">
+                <div class="stat-number red">6</div>
+                <div class="stat-desc">Service Verticals</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number red">7K+</div>
+                <div class="stat-desc">LinkedIn Connections</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number red">12</div>
+                <div class="stat-desc">Coating Types Removed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number red">1</div>
+                <div class="stat-desc">Exclusive AU/NZ Licence</div>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <h3 style="margin-bottom:16px;">Enterprise Client Roster</h3>
+            <div class="logo-wall">
+                <div class="logo-item">BHP</div>
+                <div class="logo-item">BP</div>
+                <div class="logo-item">Caltex</div>
+                <div class="logo-item">WesFarmers</div>
+                <div class="logo-item">Imatech</div>
+                <div class="logo-item">Hydro Tasmania</div>
+            </div>
+        </div>
+
+        <div class="card-grid reveal" style="margin-top:32px;">
+            <div class="card">
+                <h3>Service Verticals</h3>
+                <p>Pipelines (including live oil/gas), Buildings (asbestos/lead/PCB), Marine (ship hulls, tank linings), Storage Tanks, Bridges (up to 25mm thickness), and Offshore platforms.</p>
+            </div>
+            <div class="card">
+                <h3>The Technology</h3>
+                <p>Electromagnetic heat induction generates heat directly into the steel substrate, breaking the coating bond so it comes off in strips. No blast media, no water waste, no dust.</p>
+            </div>
+            <div class="card">
+                <h3>Key Person</h3>
+                <p>James Moran — QUT educated, 7K+ LinkedIn connections in the industrial network. Primary operator/director and the face of ACR Tech.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== WEBSITE AUDIT ============================== -->
+<section class="alt-section section-pad" id="audit">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">02 — Website Audit</span>
+            <h2>Current Site: What Needs Fixing</h2>
+            <p style="font-size:15px; color:var(--muted); max-width:640px; margin-bottom:12px; line-height:1.6;">The current site is WordPress + AIOSEO 4.7.2, built by Shared Marketing (Gold Coast). 12 pages total, several with critical issues.</p>
+        </div>
+
+        <div class="reveal" style="margin-top:24px;">
+            <h3 style="margin-bottom:12px;">Critical Issues</h3>
+            <ul class="checklist">
+                <li><strong>About page is completely blank</strong> — content doesn't render. Major credibility gap for B2B</li>
+                <li><strong>Homepage typo: "ARC TECH"</strong> instead of "ACR TECH" in the welcome section</li>
+                <li><strong>No OG image</strong> — link previews on LinkedIn, iMessage, Facebook show nothing</li>
+                <li><strong>WordPress defaults still live</strong> — sample-page, hello-world, /category/uncategorized</li>
+                <li><strong>No phone number or address</strong> visible on the contact page</li>
+                <li><strong>No team or people page</strong> — for B2B industrial services, this kills trust</li>
+                <li><strong>No blog or content hub</strong> — zero educational/SEO content</li>
+                <li><strong>Single CTA only</strong> — "Contact Us" form. No quote request, no callback, no downloads</li>
+                <li><strong>YouTube channel stagnant</strong> — 26 subscribers despite good video content</li>
+                <li><strong>No Google Business Profile</strong> found</li>
+            </ul>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:8px;">Current Branding Tokens</h3>
+            <p style="font-size:14px; color:var(--muted); margin-bottom:12px;">Reference for the rebuild — what exists today:</p>
+            <div class="swatch-row">
+                <div class="swatch"><div class="color-box" style="background:#0074DB;"></div> #0074DB Primary</div>
+                <div class="swatch"><div class="color-box" style="background:#2E3853;"></div> #2E3853 Accent</div>
+                <div class="swatch"><div class="color-box" style="background:#1B223C;"></div> #1B223C Text</div>
+                <div class="swatch"><div class="color-box" style="background:#FFFFFF; border-color:#ddd;"></div> #FFFFFF Background</div>
+            </div>
+            <p style="font-size:13px; color:var(--muted); margin-top:8px;">Font: Work Sans (heading + body) — Button: #2E3853 bg, white text, 3px radius</p>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:12px;">Current Page Status</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Page</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Homepage</td><td>Content-heavy, solid messaging</td></tr>
+                    <tr><td>About</td><td style="color:var(--red); font-weight:600;">BROKEN — renders completely empty</td></tr>
+                    <tr><td>Contact</td><td>Basic form + logo wall, no phone/address</td></tr>
+                    <tr><td>Media</td><td>8+ embedded YouTube videos</td></tr>
+                    <tr><td>Case Study: RG Tanna Coal Terminal</td><td style="color:#16A34A;">Good detail</td></tr>
+                    <tr><td>Case Study: Isaac Plain Sump</td><td style="color:#16A34A;">Good detail</td></tr>
+                    <tr><td>Case Study: Savage River Pipeline</td><td style="color:#16A34A;">Good detail</td></tr>
+                    <tr><td>Case Study: 3-Coat Polyethylene</td><td style="color:#16A34A;">Good detail</td></tr>
+                    <tr><td>Sample Page</td><td style="color:var(--red);">WordPress default — delete</td></tr>
+                    <tr><td>Hello World</td><td style="color:var(--red);">WordPress default — delete</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== COMPETITIVE LANDSCAPE ============================== -->
+<section class="section-pad" id="competitors">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">03 — Competitive Landscape</span>
+            <h2>Who They're Up Against</h2>
+            <p style="font-size:15px; color:var(--muted); max-width:640px; margin-bottom:8px; line-height:1.6;">ACR Tech's moat is the exclusive Australasian licence for RPR Technologies. No one else in AU/NZ can offer RPR-branded induction removal. But the technology category isn't locked — competitors use similar principles or alternative methods.</p>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Direct Australian Competitors</h3>
+            <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
+                <div class="competitor-card">
+                    <span class="threat-level threat-medium">Medium Threat</span>
+                    <h3>Rubber & Coating Removal (RCR)</h3>
+                    <div class="comp-meta">Perth, WA — rubberandcoatingremoval.com.au</div>
+                    <p>Also uses RPR equipment (branded as "RCR System"). WA-focused, eco-friendly messaging, rental service available. Geographically separated (WA vs QLD) but overlapping tech.</p>
+                    <p style="margin-top:8px; font-size:13px; color:var(--red);">Note: Also claims Norwegian RPR equipment — worth clarifying exclusivity terms with client.</p>
+                </div>
+                <div class="competitor-card">
+                    <span class="threat-level threat-low">Low / Partner</span>
+                    <h3>Imatech</h3>
+                    <div class="comp-meta">National presence — imatech.com.au</div>
+                    <p>Listed as both a client logo on ACR Tech's site AND hosts an RPR Systems PDF. May be a distributor/partner rather than direct competitor. Relationship needs clarification.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Indirect Competitors (Traditional Methods)</h3>
+            <p style="font-size:14px; color:var(--muted); margin-bottom:16px;">These are the incumbents ACR Tech displaces — not direct rivals, but the "do nothing / use what we've always used" competition:</p>
+            <div class="card-grid card-grid-3">
+                <div class="card">
+                    <h3>Abrasive / Sandblasting</h3>
+                    <p>ProStrip, Air Blast Australia, Best Coatings. Global market ~$516M, growing 3.5% CAGR. The most common method ACR Tech replaces.</p>
+                </div>
+                <div class="card">
+                    <h3>UHP Water Blasting</h3>
+                    <p>Various operators across QLD. High water usage and waste generation. Increasingly under environmental scrutiny.</p>
+                </div>
+                <div class="card">
+                    <h3>Chemical Stripping</h3>
+                    <p>Older method, losing market share on environmental grounds. Still used in some applications but being phased out.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">International RPR Partners (Not Competitors)</h3>
+            <p style="font-size:14px; color:var(--muted); margin-bottom:12px;">Other regional licensees — reference points for content and positioning:</p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <span style="font-family:'DM Mono',monospace; font-size:12px; padding:6px 12px; background:var(--secondary); border:1px solid var(--muted-border);">Dutch Decoating (Netherlands)</span>
+                <span style="font-family:'DM Mono',monospace; font-size:12px; padding:6px 12px; background:var(--secondary); border:1px solid var(--muted-border);">KuurmanGroep (Netherlands)</span>
+                <span style="font-family:'DM Mono',monospace; font-size:12px; padding:6px 12px; background:var(--secondary); border:1px solid var(--muted-border);">SKPS (International)</span>
+                <span style="font-family:'DM Mono',monospace; font-size:12px; padding:6px 12px; background:var(--secondary); border:1px solid var(--muted-border);">Patriot Induction (USA)</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== MARKET POSITION ============================== -->
+<section class="dark-section section-pad" id="position">
+    <div class="container">
+        <div class="reveal">
+            <span class="label label-light">04 — Market Position</span>
+            <h2>Strengths, Weaknesses & Opportunities</h2>
+        </div>
+
+        <div class="swot-grid reveal" style="margin-top:32px;">
+            <div class="swot-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                <h3 style="color:#4ADE80; border-bottom-color:#4ADE80;">Strengths</h3>
+                <ul>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Exclusive AU/NZ licence for the leading induction technology brand</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Enterprise client roster — BHP, BP, Caltex, WesFarmers</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Strong case studies with measurable results (7-8m&sup2;/hr vs 1-2m&sup2;/hr traditional)</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Environmental advantage — no blast media, no water waste, no dust</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Safety compliance — approved for asbestos, lead, PCB removal</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Active hiring (SEEK listings) — growth signal</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Visually dramatic process — natural content advantage</li>
+                </ul>
+            </div>
+            <div class="swot-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                <h3 style="color:#FCA5A5; border-bottom-color:#FCA5A5;">Weaknesses</h3>
+                <ul>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Broken website — About page empty, WordPress defaults live, no OG image</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Zero content marketing — no blog, no guides, no thought leadership</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">No visible lead funnel — just a contact form</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">YouTube stagnant — 26 subscribers despite good content</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">No pricing transparency — not even indicative ranges</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Single-channel presence — website + LinkedIn only</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Only 1 testimonial on entire site</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:20px;">
+            <div class="swot-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                <h3 style="color:#60A5FA; border-bottom-color:#60A5FA;">Opportunities</h3>
+                <ul>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;"><strong style="color:var(--bg);">Content marketing dominance</strong> — "induction coating removal" is a zero-competition keyword. Educational content could own this niche nationally</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;"><strong style="color:var(--bg);">Case study machine</strong> — BHP/BP projects should each be a detailed case study, video, and LinkedIn post</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;"><strong style="color:var(--bg);">Regulation-driven demand</strong> — tightening environmental and safety regulations favour induction over blasting</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;"><strong style="color:var(--bg);">Infrastructure boom</strong> — Australian federal/state infrastructure spending is a significant tailwind</li>
+                    <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;"><strong style="color:var(--bg);">International expansion</strong> — RPRME (Middle East entity) has been posting about ACR Tech</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== SITE ARCHITECTURE ============================== -->
+<section class="section-pad" id="architecture">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">05 — Site Architecture</span>
+            <h2>Pages the New Site Should Include</h2>
+            <p style="font-size:15px; color:var(--muted); max-width:640px; margin-bottom:32px; line-height:1.6;">Beyond what exists today, the rebuild should include these pages to support SEO and lead generation.</p>
+        </div>
+
+        <div class="reveal">
+            <h3 style="margin-bottom:16px;">Must-Have Pages</h3>
+            <div class="card-grid" style="margin-bottom:32px;">
+                <div class="card card-accent">
+                    <h3>About</h3>
+                    <p>Team, history, RPR partnership story, certifications. The current page is blank — this is the most urgent fix.</p>
+                </div>
+                <div class="card card-accent">
+                    <h3>Induction Coating Removal</h3>
+                    <p>Dedicated service/technology explainer page. Currently only explained on the homepage.</p>
+                </div>
+                <div class="card card-accent">
+                    <h3>Induction vs Sandblasting</h3>
+                    <p>Comparison page targeting searchers evaluating methods. High-value SEO opportunity.</p>
+                </div>
+                <div class="card card-accent">
+                    <h3>Asbestos Coating Removal</h3>
+                    <p>Service page targeting regulated work searches. Compliance-driven demand.</p>
+                </div>
+                <div class="card card-accent">
+                    <h3>Industry Landing Pages</h3>
+                    <p>Separate pages per vertical: Pipeline, Marine, Tanks, Bridges, Offshore, Buildings.</p>
+                </div>
+                <div class="card card-accent">
+                    <h3>Blog / Resources</h3>
+                    <p>Content hub for articles, guides, and case studies. This is the SEO engine.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <h3 style="margin-bottom:16px;">Should-Have Pages</h3>
+            <div class="card-grid" style="margin-bottom:32px;">
+                <div class="card">
+                    <h3>Pipeline Coating Removal</h3>
+                    <p>Vertical-specific landing page targeting pipeline maintenance searchers.</p>
+                </div>
+                <div class="card">
+                    <h3>Capability Statement</h3>
+                    <p>Downloadable PDF — a lead capture magnet for procurement managers.</p>
+                </div>
+                <div class="card">
+                    <h3>FAQ</h3>
+                    <p>Common questions about the process, safety, pricing, and mobilisation.</p>
+                </div>
+                <div class="card">
+                    <h3>Testimonials / Results</h3>
+                    <p>Dedicated social proof page beyond the logo wall. Results with numbers.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <h3 style="margin-bottom:12px;">SEO Priority Keywords</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Keyword</th><th>Competition</th><th>Intent</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>"induction coating removal Australia"</td>
+                        <td><span class="badge badge-zero">Zero</span></td>
+                        <td>Direct service search</td>
+                    </tr>
+                    <tr>
+                        <td>"alternative to sandblasting steel"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Comparison searchers</td>
+                    </tr>
+                    <tr>
+                        <td>"asbestos coating removal from steel"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Regulatory / compliance</td>
+                    </tr>
+                    <tr>
+                        <td>"pipeline coating removal methods"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Project-specific</td>
+                    </tr>
+                    <tr>
+                        <td>"coal tar epoxy removal"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Coating-specific</td>
+                    </tr>
+                    <tr>
+                        <td>"RPR induction coating removal"</td>
+                        <td><span class="badge badge-zero">Zero</span></td>
+                        <td>Brand / tech search</td>
+                    </tr>
+                    <tr>
+                        <td>"industrial coating removal Brisbane"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Local service search</td>
+                    </tr>
+                    <tr>
+                        <td>"environmentally friendly paint removal steel"</td>
+                        <td><span class="badge badge-low">Low</span></td>
+                        <td>Eco-conscious procurement</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== CONTENT STRATEGY ============================== -->
+<section class="alt-section section-pad" id="strategy">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">06 — Content Strategy</span>
+            <h2>The Content Opportunity</h2>
+        </div>
+
+        <div class="reveal" style="background:var(--card); border:2px solid var(--red); padding:24px; margin:24px 0;">
+            <p style="font-size:16px; font-weight:600; color:var(--fg); line-height:1.6;">Nobody in Australia is producing educational content about induction coating removal. The entire content landscape is RPR's Norwegian marketing material, a few LinkedIn posts, and generic coating removal comparison articles. <span style="color:var(--red);">ACR Tech could own this conversation nationally with basic content marketing.</span></p>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:12px;">Audience Segments</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Segment</th><th>Role</th><th>What They Care About</th><th>Best Format</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Asset Managers</strong></td>
+                        <td>Mining / oil &amp; gas ops</td>
+                        <td>Reduce downtime, extend asset life, compliance</td>
+                        <td>Case studies with ROI numbers</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Project Engineers</strong></td>
+                        <td>Specifying removal methods</td>
+                        <td>Technical specs, surface prep standards</td>
+                        <td>White papers, method comparison data</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Procurement Managers</strong></td>
+                        <td>Evaluating contractors</td>
+                        <td>Price, safety record, capability</td>
+                        <td>Capability statements, certifications</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HSE / Safety Managers</strong></td>
+                        <td>WHS compliance</td>
+                        <td>Asbestos handling, waste reduction, exclusion zones</td>
+                        <td>Regulatory guides, safety data</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Head Contractors</strong></td>
+                        <td>Downer, Monadelphous, etc.</td>
+                        <td>Reliable subcontractor, fast mobilisation</td>
+                        <td>Joint project case studies, videos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="reveal" style="margin-top:40px;">
+            <h3 style="margin-bottom:20px;">Content Pillars</h3>
+
+            <div class="pillar-card">
+                <span class="pillar-num">Pillar 1</span>
+                <h3>"Why Induction?" — Education & Evangelism</h3>
+                <p class="pillar-desc">The core job: explain what induction coating removal is and why it's superior to blasting/chemical/UHP for specific applications. Most of their market doesn't know this technology exists.</p>
+                <ul class="content-ideas">
+                    <li>"Induction vs Abrasive Blasting: Real Cost Comparison for Steel Infrastructure"</li>
+                    <li>"How Electromagnetic Heat Induction Removes Industrial Coatings — Explained Simply"</li>
+                    <li>"5 Situations Where Induction Coating Removal Beats Every Alternative"</li>
+                    <li>"The Hidden Cost of Blast Media: Waste, Logistics, and Environmental Liability"</li>
+                    <li>Video: "60-Second Demo — Watch Coal Tar Epoxy Come Off Steel Like Butter"</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <span class="pillar-num">Pillar 2</span>
+                <h3>"Proof It Works" — Case Studies & Results</h3>
+                <p class="pillar-desc">They have 4 case studies. They should have 15+. Every major project is a content asset.</p>
+                <ul class="content-ideas">
+                    <li>Expand each existing case study into: LinkedIn post + video clip + downloadable PDF</li>
+                    <li>New case studies for each vertical: pipeline, marine, bridge, tank, offshore</li>
+                    <li>"From 1-2m&sup2;/hr to 7-8m&sup2;/hr: How RG Tanna Cut Coating Removal Time by 75%"</li>
+                    <li>Before/after photo galleries for each project type</li>
+                    <li>Client testimonial videos (currently only 1 written testimonial)</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <span class="pillar-num">Pillar 3</span>
+                <h3>"Safety & Compliance" — Regulatory Content</h3>
+                <p class="pillar-desc">Induction is an approved lead and asbestos removal process. This is a massive regulatory advantage.</p>
+                <ul class="content-ideas">
+                    <li>"Asbestos Coating Removal on Steel: What Australian Regulations Require in 2026"</li>
+                    <li>"Lead Paint Removal Without Contamination: The Induction Advantage"</li>
+                    <li>"Zero Exclusion Zones, Zero Dust, Zero Blast Media: The Safety Case"</li>
+                    <li>"How Induction Meets WHS Model Regulations for Hazardous Materials"</li>
+                    <li>Downloadable: "Safety Data Sheet for Induction Coating Removal" (lead gen magnet)</li>
+                </ul>
+            </div>
+
+            <div class="pillar-card">
+                <span class="pillar-num">Pillar 4</span>
+                <h3>"Industry Intelligence" — Thought Leadership</h3>
+                <p class="pillar-desc">Position James Moran as the go-to expert on coating removal innovation in Australia.</p>
+                <ul class="content-ideas">
+                    <li>"The Future of Surface Preparation: Why Australia's Infrastructure Boom Needs Induction"</li>
+                    <li>"RPR Green Tank: How Robotics + Induction = The Future of Tank Maintenance"</li>
+                    <li>"What I Learned Removing Coatings from Australia's Largest Coal Terminal" (first-person)</li>
+                    <li>ACA (Australasian Corrosion Association) event recaps and industry commentary</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Channel Strategy</h3>
+            <div class="card-grid card-grid-3">
+                <div class="card card-accent">
+                    <h3>Primary: LinkedIn</h3>
+                    <p>James Moran's personal profile. 7K connections in the industrial network. 2-3 posts/week. Monthly long-form articles. B2B industrial procurement lives on LinkedIn.</p>
+                </div>
+                <div class="card">
+                    <h3>Secondary: Website Blog</h3>
+                    <p>2 articles/month targeting long-tail keywords. Each repurposed into LinkedIn post + email to enquiry list.</p>
+                </div>
+                <div class="card">
+                    <h3>Tertiary: YouTube</h3>
+                    <p>8+ videos exist — distribution doesn't. Edit into 60-second demos for LinkedIn. New series: "Project Spotlight".</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top:20px;">
+                <h3>Email: Nurture Sequence</h3>
+                <p>Anyone who fills in the contact form gets an automated 4-email sequence: capability statement (Day 1) → industry case study (Day 3) → cost comparison guide (Day 7) → site assessment CTA (Day 14).</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== CONTENT CALENDAR ============================== -->
+<section class="section-pad" id="calendar">
+    <div class="container">
+        <div class="reveal">
+            <span class="label">07 — 90-Day Content Calendar</span>
+            <h2>First 90 Days: Foundation to Conversion</h2>
+        </div>
+
+        <div class="reveal calendar-month">
+            <h3>Month 1: Foundation</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Week</th><th>Content</th><th>Channel</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>"What is Induction Coating Removal?" explainer</td><td>Blog + LinkedIn</td><td>SEO + education</td></tr>
+                    <tr><td>2</td><td>RG Tanna case study — LinkedIn post with photos</td><td>LinkedIn</td><td>Social proof</td></tr>
+                    <tr><td>2</td><td>"Induction vs Blasting: 5 Key Differences"</td><td>Blog</td><td>SEO comparison keyword</td></tr>
+                    <tr><td>3</td><td>60-second demo video clip (from existing footage)</td><td>LinkedIn + YouTube</td><td>Visual proof</td></tr>
+                    <tr><td>3</td><td>Capability Statement PDF</td><td>Website download</td><td>Lead magnet</td></tr>
+                    <tr><td>4</td><td>"Why We Chose Induction Over Blasting" — testimonial expansion</td><td>Blog + LinkedIn</td><td>Trust building</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="reveal calendar-month">
+            <h3>Month 2: Authority</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Week</th><th>Content</th><th>Channel</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>"Asbestos Removal from Steel: Australian Compliance Guide"</td><td>Blog</td><td>Regulatory SEO</td></tr>
+                    <tr><td>1</td><td>James Moran personal story / company journey</td><td>LinkedIn</td><td>Personal brand</td></tr>
+                    <tr><td>2</td><td>Isaac Plain Sump case study — LinkedIn post</td><td>LinkedIn</td><td>Mining vertical proof</td></tr>
+                    <tr><td>2</td><td>"The Hidden Cost of Blast Media"</td><td>Blog</td><td>Pain-point content</td></tr>
+                    <tr><td>3</td><td>Video: "Inside a Pipeline Coating Removal Project"</td><td>YouTube + LinkedIn</td><td>Visual storytelling</td></tr>
+                    <tr><td>4</td><td>"5 Questions to Ask Before Choosing a Coating Removal Method"</td><td>Blog</td><td>Buyer education</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="reveal calendar-month">
+            <h3>Month 3: Conversion</h3>
+            <table class="styled-table">
+                <thead>
+                    <tr><th>Week</th><th>Content</th><th>Channel</th><th>Purpose</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Comparison infographic: Induction vs Blasting vs Chemical</td><td>LinkedIn + Website</td><td>Shareable asset</td></tr>
+                    <tr><td>1</td><td>"How Our Process Reduces Your Environmental Liability"</td><td>Blog</td><td>Compliance angle</td></tr>
+                    <tr><td>2</td><td>New case study from recent project</td><td>Blog + LinkedIn</td><td>Fresh proof</td></tr>
+                    <tr><td>2</td><td>Email nurture sequence goes live</td><td>Email</td><td>Lead nurturing</td></tr>
+                    <tr><td>3</td><td>"RPR Green Tank: The Future of Robotic Coating Removal"</td><td>LinkedIn</td><td>Innovation positioning</td></tr>
+                    <tr><td>4</td><td>"Book a Site Assessment" campaign launch</td><td>LinkedIn + Email</td><td>Direct conversion</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="reveal" style="margin-top:16px;">
+            <h3 style="margin-bottom:12px;">90-Day Targets</h3>
+            <div class="stat-row" style="margin:0;">
+                <div class="stat-item" style="background:var(--card); border:1px solid var(--muted-border);">
+                    <div class="stat-number red">500+</div>
+                    <div class="stat-desc">Monthly Organic Visits</div>
+                </div>
+                <div class="stat-item" style="background:var(--card); border:1px solid var(--muted-border);">
+                    <div class="stat-number red">10K+</div>
+                    <div class="stat-desc">LinkedIn Impressions/mo</div>
+                </div>
+                <div class="stat-item" style="background:var(--card); border:1px solid var(--muted-border);">
+                    <div class="stat-number red">100+</div>
+                    <div class="stat-desc">YouTube Subscribers</div>
+                </div>
+                <div class="stat-item" style="background:var(--card); border:1px solid var(--muted-border);">
+                    <div class="stat-number red">8-10</div>
+                    <div class="stat-desc">Blog Posts Published</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== LINKEDIN PLAYBOOK ============================== -->
+<section class="dark-section section-pad" id="linkedin">
+    <div class="container">
+        <div class="reveal">
+            <span class="label label-light">08 — LinkedIn Playbook</span>
+            <h2>LinkedIn Strategy for James Moran</h2>
+            <p style="max-width:640px; margin-bottom:8px;">B2B industrial procurement managers live on LinkedIn. James has 7K connections. Company pages get 1.6% reach. Personal profiles generate 561% more. The strategy is clear: James's personal profile is the primary content engine.</p>
+        </div>
+
+        <div class="stat-row reveal">
+            <div class="stat-item">
+                <div class="stat-number light-red">561%</div>
+                <div class="stat-desc">More reach from personal profiles</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number light-red">-60%</div>
+                <div class="stat-desc">Reach penalty for external links</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number light-red">3x</div>
+                <div class="stat-desc">More trust from individuals vs brands</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number light-red">6.6%</div>
+                <div class="stat-desc">Engagement rate on PDF carousels</div>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:8px;">Profile Optimisation</h3>
+            <p style="margin-bottom:16px;">James's profile should work as a landing page, not a resume.</p>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                <div class="dark-card">
+                    <h3 style="color:#FCA5A5;">Current Headline</h3>
+                    <p>"Founder at ACR Tech" (generic, says nothing)</p>
+                </div>
+                <div class="dark-card">
+                    <h3 style="color:#4ADE80;">Recommended Headline</h3>
+                    <p>"Industrial Coating Removal | Mining, Oil &amp; Gas, Marine | Induction Technology — Exclusive RPR Partner for Australasia"</p>
+                </div>
+            </div>
+            <div class="dark-card" style="margin-top:16px;">
+                <h3>Other Profile Actions</h3>
+                <p>Banner image: dramatic action shot of induction removal. Featured section: pin 3-5 best project posts. About section: first person, tell the ACR Tech + RPR story. Keywords throughout: "coating removal," "mining," "oil and gas," "pipeline maintenance," "induction technology."</p>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Post Formats (Ranked by Performance)</h3>
+            <div class="li-format-grid">
+                <div class="li-format-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                    <span class="rank">1</span>
+                    <h4 style="color:var(--bg);">PDF Carousels</h4>
+                    <p style="color:var(--dark-muted);">6.6% engagement rate. 2-3x dwell time. Perfect for before/during/after project sequences.</p>
+                </div>
+                <div class="li-format-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                    <span class="rank">2</span>
+                    <h4 style="color:var(--bg);">Native Video</h4>
+                    <p style="color:var(--dark-muted);">3x more impressions than images. Vertical 9:16 gets +71%. Never share YouTube links.</p>
+                </div>
+                <div class="li-format-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                    <span class="rank">3</span>
+                    <h4 style="color:var(--bg);">Multi-Image</h4>
+                    <p style="color:var(--dark-muted);">Before/after sequences, job site progress. Strong visual storytelling.</p>
+                </div>
+                <div class="li-format-card" style="background:var(--dark-card); border-color:#3F3F46;">
+                    <span class="rank">4</span>
+                    <h4 style="color:var(--bg);">Text-Only</h4>
+                    <p style="color:var(--dark-muted);">Works when the insight is genuinely valuable. Strong hook essential.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Posting Schedule</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px;">
+                <div class="dark-card" style="text-align:center;">
+                    <h3 style="color:#4ADE80; font-size:13px;">Tuesday</h3>
+                    <p style="font-size:20px; font-weight:700; color:var(--bg);">8-9am AEST</p>
+                    <p>Before fieldwork, morning briefing window</p>
+                </div>
+                <div class="dark-card" style="text-align:center;">
+                    <h3 style="color:#4ADE80; font-size:13px;">Wednesday</h3>
+                    <p style="font-size:20px; font-weight:700; color:var(--bg);">10-11am AEST</p>
+                    <p>Mid-morning admin block</p>
+                </div>
+                <div class="dark-card" style="text-align:center;">
+                    <h3 style="color:#4ADE80; font-size:13px;">Thursday</h3>
+                    <p style="font-size:20px; font-weight:700; color:var(--bg);">2-3pm AEST</p>
+                    <p>Post-lunch, shift change window</p>
+                </div>
+            </div>
+            <p style="margin-top:12px; font-size:13px; color:#FCA5A5;">Critical: James must be available to respond to comments in the first 60 minutes after posting. The algorithm evaluates engagement in this window to decide amplification.</p>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Content Mix</h3>
+            <div style="display:grid; grid-template-columns:7fr 2fr 1fr; gap:4px; height:32px; margin-bottom:12px;">
+                <div style="background:var(--red); display:flex; align-items:center; justify-content:center; font-family:'DM Mono',monospace; font-size:12px; color:white; font-weight:500;">70% Value / Education</div>
+                <div style="background:#60A5FA; display:flex; align-items:center; justify-content:center; font-family:'DM Mono',monospace; font-size:11px; color:white; font-weight:500;">20% Projects</div>
+                <div style="background:#4ADE80; display:flex; align-items:center; justify-content:center; font-family:'DM Mono',monospace; font-size:10px; color:var(--dark); font-weight:500;">10%</div>
+            </div>
+            <p style="font-size:13px; color:var(--dark-muted);">70% technical explainers, industry commentary, method comparisons. 20% project showcases, before/afters, case studies. 10% company/team content, hiring, safety milestones.</p>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Video Strategy</h3>
+            <div class="dark-card">
+                <p style="color:var(--bg); font-weight:600; margin-bottom:8px;">Never share YouTube links on LinkedIn — upload natively.</p>
+                <p>YouTube links get ~60% reach reduction. Cut existing 8+ videos into 30-60 second highlight clips for LinkedIn. Full-length versions stay on YouTube for search/SEO. Specs: Vertical 9:16 or 4:5, MP4, captions always, hook in first 3 seconds, brand visible in first 4 seconds (+69% performance).</p>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Employee Advocacy (Small Team)</h3>
+            <div class="dark-card">
+                <p>Set up a shared WhatsApp/Signal group where field workers dump raw photos and videos from job sites — no captions needed. James pulls the best visuals and writes the posts. Tag team members when featured. Don't force field workers to write LinkedIn posts — capture raw content from the field, polish centrally.</p>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Hashtag Strategy</h3>
+            <p style="margin-bottom:12px;">3-5 per post. Mix broad for reach + niche for targeting. Keywords in post text matter more than hashtags.</p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(96,165,250,0.2); color:#93C5FD; border:1px solid rgba(96,165,250,0.3);">#Mining</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(96,165,250,0.2); color:#93C5FD; border:1px solid rgba(96,165,250,0.3);">#OilAndGas</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(96,165,250,0.2); color:#93C5FD; border:1px solid rgba(96,165,250,0.3);">#Infrastructure</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(74,222,128,0.2); color:#86EFAC; border:1px solid rgba(74,222,128,0.3);">#CoatingRemoval</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(74,222,128,0.2); color:#86EFAC; border:1px solid rgba(74,222,128,0.3);">#SurfacePreparation</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(74,222,128,0.2); color:#86EFAC; border:1px solid rgba(74,222,128,0.3);">#IndustrialMaintenance</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(252,165,165,0.2); color:#FCA5A5; border:1px solid rgba(252,165,165,0.3);">#InductionHeating</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(252,165,165,0.2); color:#FCA5A5; border:1px solid rgba(252,165,165,0.3);">#PipelineMaintenance</span>
+                <span style="font-family:'DM Mono',monospace; font-size:11px; padding:4px 10px; background:rgba(234,179,8,0.2); color:#FDE047; border:1px solid rgba(234,179,8,0.3);">#BrisbaneIndustry</span>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">LinkedIn Newsletter (Launch After 3 Months)</h3>
+            <div class="dark-card">
+                <p>Wait until 3 months of consistent 3x/week posting. Then launch monthly: "The Coating Removal Report" or similar. Newsletters bypass the feed algorithm — go directly to subscriber notifications and email. Content: one deep case study, one technical insight, one industry observation per issue.</p>
+            </div>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">Mistakes to Avoid</h3>
+            <ol class="mistakes-list">
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Using the company page as primary channel (use James's personal profile)</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Sharing YouTube links instead of native video (-60% reach)</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Posting without being available to engage in the first hour</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Stock photos instead of real job site content</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">"We're proud to announce..." posts (lead with value, not corporate announcements)</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Inconsistency — the first 30-60 days will feel like shouting into the void. Persist</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Only posting about the company — 70% should be value/education</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Not engaging with others' content — commenting on client and industry posts is free reach</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Forgetting the call to action on the profile itself</li>
+                <li style="color:var(--dark-muted); border-bottom-color:#3F3F46;">Not leveraging existing relationships — DM 10-15 key connections when starting</li>
+            </ol>
+        </div>
+
+        <div class="reveal" style="margin-top:32px;">
+            <h3 style="margin-bottom:16px;">ACR Tech's Unfair Advantage on LinkedIn</h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+                <div class="dark-card">
+                    <h3 style="color:#4ADE80;">Visually Dramatic Process</h3>
+                    <p>Induction coating removal is genuinely mesmerising to watch. Most industrial content is boring — this stops the scroll.</p>
+                </div>
+                <div class="dark-card">
+                    <h3 style="color:#4ADE80;">Blue-Chip Client Names</h3>
+                    <p>BHP, BP, Caltex create instant credibility. Named client work (with permission) creates FOMO in procurement networks.</p>
+                </div>
+                <div class="dark-card">
+                    <h3 style="color:#4ADE80;">7K Existing Connections</h3>
+                    <p>Already embedded in the industrial network. Not starting from zero.</p>
+                </div>
+                <div class="dark-card">
+                    <h3 style="color:#4ADE80;">Zero Content Competition</h3>
+                    <p>No one else is producing educational content about induction coating removal in Australia. The bar is remarkably low.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== KEY RECOMMENDATIONS ============================== -->
+<section class="dark-section section-pad" id="recommendations" style="border-top:3px solid var(--red);">
+    <div class="container">
+        <div class="reveal">
+            <span class="label label-light">09 — Key Recommendations</span>
+            <h2>Summary: What to Do Next</h2>
+            <p style="max-width:640px; margin-bottom:32px;">Actionable recommendations across website, content, and SEO — prioritised for maximum impact.</p>
+        </div>
+
+        <div class="rec-grid reveal">
+            <div class="rec-card">
+                <div class="rec-category">Website Rebuild</div>
+                <h3>Fix the foundation first</h3>
+                <ol>
+                    <li>Fix the broken About page — add team, history, RPR partnership story</li>
+                    <li>Add dedicated service pages per vertical (Pipeline, Marine, Tanks, Bridges, Offshore)</li>
+                    <li>Build an "Induction vs Sandblasting" comparison page (high-value SEO)</li>
+                    <li>Build a blog/resources section from day one</li>
+                    <li>Set up proper OG images for link preview across all pages</li>
+                    <li>Add multiple CTAs — capability statement download, site assessment booking, email subscribe</li>
+                    <li>Set up Google Business Profile</li>
+                    <li>Remove all WordPress defaults</li>
+                </ol>
+            </div>
+            <div class="rec-card">
+                <div class="rec-category">Content & Marketing</div>
+                <h3>Start LinkedIn immediately</h3>
+                <ol>
+                    <li>James Moran's personal profile: 3x/week, starting now</li>
+                    <li>Produce 2 blog articles/month targeting zero-competition keywords</li>
+                    <li>Repurpose existing YouTube footage into 30-60 second native LinkedIn clips</li>
+                    <li>Expand case studies from 4 to 8+</li>
+                    <li>Build a 4-email nurture sequence for contact form submissions</li>
+                    <li>Launch LinkedIn newsletter after 3 months of consistent posting</li>
+                </ol>
+            </div>
+            <div class="rec-card">
+                <div class="rec-category">SEO</div>
+                <h3>Own the zero-competition keywords</h3>
+                <ol>
+                    <li>Target "induction coating removal Australia" — currently zero competition</li>
+                    <li>Create comparison content (induction vs blasting, induction vs chemical)</li>
+                    <li>Build regulatory/compliance content for asbestos and lead coating removal</li>
+                    <li>Ensure each service vertical has its own landing page with unique content</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+    <div class="footer-inner">
+        <p><a href="https://unpaste.ai" target="_blank">unpaste.ai</a> &middot; Brisbane, Australia &middot; <a href="mailto:elliot@unpaste.co">elliot@unpaste.co</a></p>
+        <p>Prepared February 2026 &middot; Confidential</p>
+    </div>
+</footer>
+
+<!-- ============================== SCRIPTS ============================== -->
+<script>
+    // Scroll progress bar
+    window.addEventListener('scroll', () => {
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+        const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const progress = (scrollTop / scrollHeight) * 100;
+        document.getElementById('scrollProgress').style.width = progress + '%';
+    });
+
+    // IntersectionObserver fade-in reveals
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Active section tracking for nav
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.section-nav a');
+
+    const navObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                navLinks.forEach(link => {
+                    link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+                });
+                // Scroll active nav link into view
+                const activeLink = document.querySelector('.section-nav a.active');
+                if (activeLink) {
+                    activeLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                }
+            }
+        });
+    }, { threshold: 0.2, rootMargin: '-80px 0px -60% 0px' });
+
+    sections.forEach(section => navObserver.observe(section));
+</script>
+
+</body>
+</html>
